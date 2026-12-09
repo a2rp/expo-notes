@@ -73,6 +73,8 @@ Treat JavaScript updates as production code. Review changes, keep secrets out of
 
 **Task:** Decide whether each change can be delivered as a JavaScript update or usually needs a native build.
 
+**Solved answer:**
+
 ```text
 Change button copy:                    JS update
 Fix a JavaScript list-rendering bug:   JS update, if runtime-compatible
