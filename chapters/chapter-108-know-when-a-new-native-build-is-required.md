@@ -75,6 +75,8 @@ When a native build changes capabilities, its runtime compatibility may change. 
 
 **Task:** Mark each change “JS update” or “native build”.
 
+**Solved answer:**
+
 ```text
 Change button spacing:                    JS update
 Add a native barcode-scanner package:     native build
