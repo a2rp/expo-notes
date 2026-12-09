@@ -89,6 +89,8 @@ Development builds should use development endpoints and test accounts. Productio
 
 **Task:** For each change, decide whether a native rebuild is usually required.
 
+**Solved answer:**
+
 ```text
 Change a React component's text:             no
 Add a package with native code:              yes
