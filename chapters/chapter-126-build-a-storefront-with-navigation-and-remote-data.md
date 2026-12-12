@@ -126,3 +126,7 @@ Before checkout, validate product IDs against current catalog data and submit th
 - Share cart state across routes and validate quantities.
 - Use integer minor units for display calculations, but let the server calculate checkout totals.
 - Handle responsive layout, missing data, slow networks, and stale products.
+
+## References
+
+- [Expo Router navigation](https://docs.expo.dev/router/basics/navigation/)

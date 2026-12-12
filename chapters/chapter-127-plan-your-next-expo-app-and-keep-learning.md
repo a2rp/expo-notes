@@ -121,3 +121,7 @@ Implement “create habit” and “mark complete” first. Add streak rules onl
 - Choose the simplest architecture that supports current requirements.
 - Build incrementally, test across platforms, and review privacy/accessibility before release.
 - Keep learning by making small changes, measuring the result, and improving a working app.
+
+## References
+
+- [Expo learning resources](https://docs.expo.dev/learn/)
