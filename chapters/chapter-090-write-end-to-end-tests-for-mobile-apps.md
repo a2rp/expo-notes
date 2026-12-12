@@ -103,3 +103,7 @@ Use stable labels such as “New task”, “Task title”, “Save task”, and
 - Use isolated data, stable selectors, and condition-based waits.
 - Test OS permission branches deliberately and keep sensitive data out of logs.
 - Combine E2E with unit/component tests and device coverage.
+
+## References
+
+- [Maestro mobile UI testing](https://maestro.mobile.dev/getting-started)

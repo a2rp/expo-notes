@@ -83,3 +83,7 @@ Provide these appropriately sized variants (or use an image service that returns
 - Optimize image dimensions, formats, fonts, and unused dependencies.
 - Load optional large content on demand while honoring offline promises.
 - Verify the installed production build and retain acceptable quality.
+
+## References
+
+- [EAS Build app size](https://docs.expo.dev/build-reference/apk-size/)

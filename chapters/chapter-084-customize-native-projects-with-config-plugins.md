@@ -135,3 +135,7 @@ Test the plugin both when the key is missing and when the app already provides a
 - Use only plugin options supported by installed versions.
 - Preserve intentional app configuration and make modifications idempotent.
 - Inspect generated changes, regenerate cleanly, and build/test native output.
+
+## References
+
+- [Config plugins](https://docs.expo.dev/config-plugins/introduction/)

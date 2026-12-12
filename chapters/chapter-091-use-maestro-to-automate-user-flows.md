@@ -106,3 +106,7 @@ Use an isolated test backend that deterministically rejects these credentials. A
 - Keep app state and test data deterministic.
 - Use labels, explicit permission states, and condition-based synchronization.
 - Inspect screenshots/logs on failure and protect test credentials.
+
+## References
+
+- [Maestro documentation](https://maestro.mobile.dev/)

@@ -108,3 +108,7 @@ An application identifier, signing identity, and update channel have release con
 - Request and declare only permissions needed by real features.
 - Use plugins and app configuration for repeatable native setup.
 - Inspect resolved configuration and verify changes in actual platform builds.
+
+## References
+
+- [Expo app configuration](https://docs.expo.dev/workflow/configuration/)

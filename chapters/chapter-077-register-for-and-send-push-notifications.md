@@ -148,3 +148,7 @@ The destination is only a navigation hint. The screen must still load the task a
 - Keep provider secrets on the server and associate tokens with authenticated devices.
 - Handle token rotation, logout, foreground display, cold starts, and taps.
 - Keep notification payloads small and non-sensitive; validate every destination.
+
+## References
+
+- [Expo push notifications](https://docs.expo.dev/push-notifications/overview/)

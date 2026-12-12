@@ -107,3 +107,7 @@ The rule: rebuild when the installed binary's native code or resources must chan
 - Use the development client for native packages, plugins, and configuration changes.
 - Rebuild after native changes; fast refresh updates JavaScript only.
 - Keep development configuration separate from production and test device connectivity.
+
+## References
+
+- [Development builds](https://docs.expo.dev/develop/development-builds/introduction/)

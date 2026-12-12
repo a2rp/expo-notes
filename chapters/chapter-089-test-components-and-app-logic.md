@@ -136,3 +136,7 @@ The test describes what a user sees and does, so the implementation can later ch
 - Cover loading, success, empty, and failure behavior for async screens.
 - Mock external boundaries and wait for state changes instead of sleeping blindly.
 - Combine automated tests with real-device checks for native capabilities.
+
+## References
+
+- [Expo unit testing](https://docs.expo.dev/develop/unit-testing/)

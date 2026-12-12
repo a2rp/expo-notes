@@ -89,3 +89,7 @@ Keep the same production application identifiers across production releases. If 
 - Configure endpoints, identifiers, and distribution intent explicitly.
 - Keep `eas.json` reproducible while storing secrets in protected systems.
 - Verify the selected profile and resolved config before each build.
+
+## References
+
+- [EAS Build configuration](https://docs.expo.dev/build/eas-json/)

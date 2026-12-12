@@ -98,3 +98,7 @@ The release owner records who verified each item and which artifact/commit was t
 - Combine automated checks, real-device tests, privacy review, and store preparation.
 - Test the release-like binary, not only a development session.
 - Plan rollout monitoring and recognize when a native rebuild is required.
+
+## References
+
+- [Expo application services](https://docs.expo.dev/eas/)

@@ -99,3 +99,7 @@ Invite collaborators through project access controls instead of sharing account 
 - Link the local app to the intended hosted project and review config changes.
 - Keep project IDs stable and distinguish them from secret credentials.
 - Grant individual collaborators access instead of sharing account passwords.
+
+## References
+
+- [Expo accounts](https://docs.expo.dev/accounts/overview/)

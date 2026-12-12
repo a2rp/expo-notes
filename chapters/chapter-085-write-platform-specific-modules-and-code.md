@@ -117,3 +117,7 @@ The fallback prevents crashes or confusing blank values when a new platform or t
 - Use runtime checks for small branches and platform files for distinct implementations.
 - Platform checks do not replace installing native modules and rebuilding.
 - Test all supported platforms and provide an explicit fallback.
+
+## References
+
+- [Platform-specific code](https://reactnative.dev/docs/platform-specific-code)

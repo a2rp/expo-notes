@@ -118,3 +118,7 @@ Do not put private session credentials in `code`. The UI message confirms the co
 - Use explicit copy/paste controls and give accessible confirmation.
 - Treat pasted content as untrusted input.
 - Keep secrets out of the clipboard and share only the intended content.
+
+## References
+
+- [Expo Clipboard](https://docs.expo.dev/versions/latest/sdk/clipboard/)

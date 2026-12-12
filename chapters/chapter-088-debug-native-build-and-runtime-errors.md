@@ -95,3 +95,7 @@ This report isolates a permission-state reproduction and captures enough context
 - Start with the first useful error and verify compatible package versions.
 - Rebuild when native code changes and inspect status before destructive cleanup.
 - Redact logs and fix one cause at a time with a reproducible test.
+
+## References
+
+- [Expo debugging](https://docs.expo.dev/debugging/overview/)

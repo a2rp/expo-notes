@@ -117,3 +117,7 @@ Call this during startup after preventing automatic splash hiding with the packa
 - Keep launch visuals simple and readable at every size.
 - Always hide the splash even when startup work fails.
 - Rebuild native binaries when configuration changes require it and verify on device.
+
+## References
+
+- [Expo SplashScreen](https://docs.expo.dev/versions/latest/sdk/splash-screen/)

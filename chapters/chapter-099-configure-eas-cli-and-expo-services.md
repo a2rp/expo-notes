@@ -101,3 +101,7 @@ Then manually confirm the resolved app owner/project ID, production API configur
 - Inspect project config and diffs before hosted operations.
 - Use command help because options can change between versions.
 - Keep credentials in supported protected systems and rotate exposed values.
+
+## References
+
+- [EAS CLI](https://docs.expo.dev/eas/cli/)

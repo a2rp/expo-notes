@@ -113,3 +113,7 @@ Verify that the screen reader announces the switch name and state, and that the 
 - Make text, color, focus, gestures, and touch targets usable by more people.
 - Announce important feedback and preserve logical reading order.
 - Test with assistive technologies; automated checks alone are insufficient.
+
+## References
+
+- [React Native accessibility](https://reactnative.dev/docs/accessibility)

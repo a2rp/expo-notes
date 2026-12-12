@@ -125,3 +125,7 @@ Import the sensor API selected for the project. For high-frequency sensors, cons
 - Keep sensor subscriptions short-lived and remove them on cleanup.
 - Tune update rate for responsiveness, battery, and rendering performance.
 - Collect device information only when a clear feature requires it.
+
+## References
+
+- [Expo Haptics](https://docs.expo.dev/versions/latest/sdk/haptics/)

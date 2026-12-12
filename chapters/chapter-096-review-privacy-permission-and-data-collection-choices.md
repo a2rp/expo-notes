@@ -93,3 +93,7 @@ This reduces access, precision, transmission, and retention while preserving the
 - Protect data in transit, at rest, and in logs.
 - Review third-party packages and test deletion and denied-permission paths.
 - Keep privacy claims consistent with actual app behavior.
+
+## References
+
+- [Expo permissions guide](https://docs.expo.dev/guides/permissions/)

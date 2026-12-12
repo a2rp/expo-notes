@@ -98,3 +98,7 @@ Do not rely on a one-time edit that is erased the next time native projects are 
 - Clean regeneration can remove manual native edits.
 - Keep native customization reproducible with plugins or an intentionally maintained project.
 - Native changes require native builds and should be reviewed on both platforms.
+
+## References
+
+- [Continuous Native Generation](https://docs.expo.dev/workflow/continuous-native-generation/)

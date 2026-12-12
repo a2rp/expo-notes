@@ -133,3 +133,7 @@ In a production flow, consider what should happen if scheduling fails after the 
 - Save notification IDs so reminders can be canceled or replaced.
 - Keep payloads small and private; validate navigation targets after a tap.
 - Respect user settings and avoid orphan or excessive notifications.
+
+## References
+
+- [Expo Notifications](https://docs.expo.dev/versions/latest/sdk/notifications/)

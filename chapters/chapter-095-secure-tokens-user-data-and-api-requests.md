@@ -107,3 +107,7 @@ The generic type is compile-time only; validate the response at runtime when dat
 - The backend enforces identity and authorization on every request.
 - Validate both input and response data and minimize stored personal data.
 - HTTPS, secure storage, and obfuscation help in specific ways but do not replace secure server design.
+
+## References
+
+- [Expo SecureStore](https://docs.expo.dev/versions/latest/sdk/securestore/)

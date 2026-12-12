@@ -135,3 +135,7 @@ Catch the thrown validation error in the screen and show a clear message. Keep t
 - Treat cancellation as a normal result and validate file metadata carefully.
 - Picker URIs may be temporary; manage copied files and cleanup deliberately.
 - Let users review what they share and avoid exposing private details unexpectedly.
+
+## References
+
+- [Expo Sharing](https://docs.expo.dev/versions/latest/sdk/sharing/)

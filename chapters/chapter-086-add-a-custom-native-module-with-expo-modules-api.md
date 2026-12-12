@@ -132,3 +132,7 @@ Also test missing-module behavior, platform support, and native exceptions in a 
 - Define a small typed interface and implement each target platform deliberately.
 - Native modules require a new development/release build and real-device testing.
 - Validate boundary inputs and document unsupported platform behavior.
+
+## References
+
+- [Expo Modules API](https://docs.expo.dev/modules/overview/)

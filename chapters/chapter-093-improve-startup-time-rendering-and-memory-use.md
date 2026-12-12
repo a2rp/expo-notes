@@ -107,3 +107,7 @@ For a very large dataset, perform search in a database or server rather than fil
 - Use virtualized lists, stable keys, and appropriately sized images.
 - Keep memoization purposeful and avoid blocking the JS thread.
 - Verify improvements in release-like builds and on target devices.
+
+## References
+
+- [React Native performance overview](https://reactnative.dev/docs/performance)
