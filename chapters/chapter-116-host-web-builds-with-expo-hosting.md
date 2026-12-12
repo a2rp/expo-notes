@@ -95,3 +95,7 @@ Keep the previous deployment or a known-good source commit available. If a deplo
 - Use preview deployments for validation and promote deliberately.
 - Verify project, environment, routes, domain, and API configuration.
 - Keep browser-visible variables public and server secrets protected.
+
+## References
+
+- [Expo web deployment options](https://docs.expo.dev/deploy/web/)

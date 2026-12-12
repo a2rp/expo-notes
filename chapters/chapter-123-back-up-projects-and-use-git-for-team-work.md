@@ -100,3 +100,7 @@ If a rebase conflict occurs, resolve it carefully, run checks, then continue wit
 - Push commits to maintain a remote project history and backup.
 - Use branches/reviews for shared work and resolve conflicts intentionally.
 - Never store secrets in Git; use protected credential storage and rotate leaks.
+
+## References
+
+- [GitHub documentation](https://docs.github.com/en/get-started/using-git/about-git)

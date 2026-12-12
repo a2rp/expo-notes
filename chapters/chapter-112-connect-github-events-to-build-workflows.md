@@ -97,3 +97,7 @@ Keep production signing/submission secrets unavailable to untrusted pull request
 - Use branch/PR triggers intentionally with preview environments.
 - Keep production secrets out of untrusted workflows and gate submission.
 - Trace artifacts to the source commit and inspect trigger configuration when runs fail.
+
+## References
+
+- [EAS GitHub integration](https://docs.expo.dev/build/building-on-ci/)

@@ -139,3 +139,7 @@ After validation, process/copy the photo, insert metadata with parameterized SQL
 - Preview media and handle cancellation, denied permissions, and oversized files.
 - Coordinate file and database writes so failures do not leave orphaned data.
 - Protect local photos, avoid accidental uploads, and test real device behavior.
+
+## References
+
+- [Expo Camera](https://docs.expo.dev/versions/latest/sdk/camera/)

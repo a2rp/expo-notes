@@ -85,3 +85,7 @@ Review who can read or change CI secrets. Rotate credentials periodically and im
 - Use protected, environment-scoped CI secret stores and minimum access.
 - Do not echo secrets or bundle privileged values into client code.
 - Rotate exposed credentials; deleting current settings does not erase history.
+
+## References
+
+- [EAS environment variables](https://docs.expo.dev/eas/environment-variables/)

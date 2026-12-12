@@ -113,3 +113,7 @@ Workflow job syntax can differ by job type and service version; validate against
 - Use explicit profiles and dependencies so tests gate releases.
 - Protect workflow changes and credentials because jobs can publish artifacts.
 - Review logs, trace builds to commits, and separate preview from production.
+
+## References
+
+- [EAS Workflows](https://docs.expo.dev/eas/workflows/get-started/)

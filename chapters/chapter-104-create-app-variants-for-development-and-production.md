@@ -113,3 +113,7 @@ Use the result consistently when resolving app config and service settings. Add 
 - Keep production identity stable and use distinct identifiers for side-by-side installs.
 - Resolve and inspect actual configuration before building or publishing.
 - Align update project, channel, and runtime so variants do not receive each other's updates.
+
+## References
+
+- [EAS build profiles](https://docs.expo.dev/build/eas-json/)

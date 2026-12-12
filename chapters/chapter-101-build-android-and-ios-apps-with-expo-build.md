@@ -85,3 +85,7 @@ Keep lockfiles committed, pin appropriate dependency ranges, record the source c
 - Read logs and fix the first underlying build error.
 - Install and test the actual artifact before distribution.
 - Use secure credential handling and reproducible dependencies.
+
+## References
+
+- [EAS Build](https://docs.expo.dev/build/introduction/)

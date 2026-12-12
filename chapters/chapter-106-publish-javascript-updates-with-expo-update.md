@@ -91,3 +91,7 @@ Before publishing, confirm the installed binary's runtime compatibility, update 
 - Runtime compatibility and correct channel targeting are essential.
 - Test on matching binaries and monitor after publishing.
 - Restrict update publishing and keep a recovery path for both JS and native failures.
+
+## References
+
+- [EAS Update](https://docs.expo.dev/eas-update/introduction/)

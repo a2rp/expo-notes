@@ -88,3 +88,7 @@ Ensure the web fallback offers a meaningful alternative, and test the native sca
 - Verify package support, permissions, lifecycle, and native configuration.
 - Use responsive/safe-area-aware layouts and test keyboard/back behavior.
 - Isolate large platform differences and provide clear web/unsupported fallbacks.
+
+## References
+
+- [Platform-specific code](https://reactnative.dev/docs/platform-specific-code)

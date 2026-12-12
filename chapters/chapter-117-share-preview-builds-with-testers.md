@@ -88,3 +88,7 @@ Screenshot/log attached? (remove personal data and secrets first)
 - Record build and source commit so feedback maps to a specific artifact.
 - Give clear test tasks and gather reproducible reports.
 - Protect tester data and test upgrades as well as fresh installs.
+
+## References
+
+- [EAS internal distribution](https://docs.expo.dev/build/internal-distribution/)

@@ -77,3 +77,7 @@ Use CLI help and the current credentials commands to inspect status. Command nam
 - Android and iOS use different signing credentials; protect both.
 - Use secure credential management and controlled access.
 - Exposed signing credentials require rotation/revocation planning, not just deleting a file.
+
+## References
+
+- [EAS credentials](https://docs.expo.dev/app-signing/app-credentials/)

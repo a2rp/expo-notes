@@ -99,3 +99,7 @@ The placeholders `X` and `Y` must be replaced with the actual ranges from the er
 - Investigate peer conflicts before forcing an install.
 - Native dependency changes require a rebuilt client and platform testing.
 - Remove unused packages and review dependency updates intentionally.
+
+## References
+
+- [Expo dependency validation](https://docs.expo.dev/more/expo-cli/#config)

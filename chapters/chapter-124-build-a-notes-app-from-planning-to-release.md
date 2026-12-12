@@ -166,3 +166,7 @@ The `.slice()` creates a copy before sorting, preserving the caller's array. Add
 - Use stable IDs, validation, persistence, and distinct empty/error states.
 - Test pure logic, UI behavior, and at least one complete persisted flow.
 - Treat sync, attachments, and backup as additional product/security design work.
+
+## References
+
+- [Expo tutorial](https://docs.expo.dev/tutorial/create-your-first-app/)

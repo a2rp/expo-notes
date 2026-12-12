@@ -111,3 +111,7 @@ Extend the check to validate runtime strategy and actual branch mapping from the
 - Keep development, preview, and production routing separate.
 - Runtime versions protect native compatibility.
 - Verify the installed build's channel, branch mapping, runtime, and update policy when debugging.
+
+## References
+
+- [EAS Update channels](https://docs.expo.dev/eas-update/eas-cli/)

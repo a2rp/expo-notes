@@ -99,3 +99,7 @@ The description states current functionality. Release notes mention changes actu
 - Use genuine screenshots with private information removed.
 - Complete privacy and content declarations based on actual SDK behavior.
 - Match release notes and localized assets to the submitted version.
+
+## References
+
+- [Apple App Store submission](https://developer.apple.com/app-store/submissions/)

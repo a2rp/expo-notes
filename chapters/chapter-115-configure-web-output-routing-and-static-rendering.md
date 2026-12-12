@@ -104,3 +104,7 @@ Do not bake personal dashboard data into static HTML. Test direct help-page URLs
 - Static generation requires known routes and refreshes build-time data only on redeploy.
 - Test nested direct URLs and browser refresh on the deployed output.
 - Keep private data out of public static HTML and use compatible hosting for server output.
+
+## References
+
+- [Expo Router static rendering](https://docs.expo.dev/router/reference/static-rendering/)

@@ -95,3 +95,7 @@ For a production sanitizer, also inspect nested objects, arrays, URLs, and excep
 - Sanitize diagnostics and collect only what helps resolve issues.
 - Separate test and production reporting and protect access/retention.
 - Match the recovery action to the failure; native problems may need a new build.
+
+## References
+
+- [Sentry for Expo](https://docs.sentry.io/platforms/react-native/)

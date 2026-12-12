@@ -107,3 +107,7 @@ Then configure the selected mode, export, test direct route access, and verify s
 - Export to `dist/`, test it, and deploy the fresh output.
 - Preview and production targets, domains, redirects, and API settings all need verification.
 - Static hosting does not provide request-time server logic by itself.
+
+## References
+
+- [Expo web deployment](https://docs.expo.dev/deploy/web/)

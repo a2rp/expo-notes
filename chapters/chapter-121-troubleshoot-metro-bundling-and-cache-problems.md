@@ -98,3 +98,7 @@ Deleting `node_modules`, lockfiles, or native directories can create new version
 - Verify imports, package installation, and exact filename case.
 - Restart Metro after config changes; clear cache only for likely cache symptoms.
 - Preserve lockfiles and project work while debugging.
+
+## References
+
+- [Metro bundler](https://docs.expo.dev/guides/customizing-metro/)

@@ -88,3 +88,7 @@ Keep the source commit and artifact IDs associated with the submission so a stor
 - Verify app identifiers, environment, signing, and build numbers first.
 - Android tracks and iOS TestFlight/App Store each have distinct release steps.
 - Prepare metadata and monitor processing and review results.
+
+## References
+
+- [EAS Submit](https://docs.expo.dev/submit/introduction/)

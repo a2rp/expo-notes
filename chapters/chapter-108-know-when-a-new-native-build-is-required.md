@@ -93,3 +93,7 @@ After classification, confirm that the selected update channel and runtime match
 - New native modules, permissions, resources, and configuration require a build.
 - Verify that the correct artifact is installed before debugging module availability.
 - Align native runtime changes with update channels and compatible binaries.
+
+## References
+
+- [EAS Update runtime versions](https://docs.expo.dev/eas-update/runtime-versions/)

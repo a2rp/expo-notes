@@ -86,3 +86,7 @@ This checks a simple format only. A release process should also verify platform 
 - Increment platform build values according to store requirements.
 - Use one source of truth and record build metadata with each artifact.
 - Validate release versions before building and uploading.
+
+## References
+
+- [App version management](https://docs.expo.dev/build-reference/app-versions/)

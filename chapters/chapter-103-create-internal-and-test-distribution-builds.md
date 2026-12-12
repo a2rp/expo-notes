@@ -80,3 +80,7 @@ Some internal distribution credentials or builds may expire or need replacement.
 - Use staging endpoints and test data; protect install links and signing credentials.
 - Test upgrades and platform-specific behavior, not just fresh installation.
 - Collect reproducible, privacy-safe feedback from testers.
+
+## References
+
+- [Internal distribution](https://docs.expo.dev/build/internal-distribution/)

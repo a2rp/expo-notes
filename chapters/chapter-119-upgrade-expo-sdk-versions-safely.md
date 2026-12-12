@@ -101,3 +101,7 @@ Commit the SDK and lockfile changes together with necessary native/config change
 - Align dependencies with the selected SDK and inspect automated fixes.
 - Treat generated versus manually maintained native projects differently.
 - Rebuild and test native features, migrations, and release artifacts.
+
+## References
+
+- [Upgrade Expo SDK](https://docs.expo.dev/workflow/upgrading-expo-sdk-walkthrough/)
