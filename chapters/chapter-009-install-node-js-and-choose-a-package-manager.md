@@ -205,3 +205,7 @@ The example compares only major numbers. Real version compatibility can also dep
 ## Chapter Checkpoint
 
 You are ready to continue when you can verify Node.js, identify the project's package manager from its lockfile, and choose `expo install` for SDK-sensitive native packages.
+
+## References
+
+- [Node.js downloads](https://nodejs.org/en/download)

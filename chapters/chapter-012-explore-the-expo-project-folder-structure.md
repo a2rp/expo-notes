@@ -267,3 +267,7 @@ The first row displays `450 m away`; the second displays `3.2 km away`. The help
 ## Chapter Checkpoint
 
 You are ready to continue when you can locate the route, find its configuration, and decide where a reusable component, static asset, and pure helper belong.
+
+## References
+
+- [Expo project structure](https://docs.expo.dev/get-started/create-a-project/#whats-included-in-the-project)

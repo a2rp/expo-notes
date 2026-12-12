@@ -263,3 +263,7 @@ The word `Unread` makes the state understandable without color. Replace the log 
 ## Chapter Checkpoint
 
 You are ready to continue when you can build a screen by nesting `View` containers, display strings inside `Text`, and make a custom action with an accessible `Pressable`.
+
+## References
+
+- [React Native core components](https://reactnative.dev/docs/components-and-apis)

@@ -173,3 +173,7 @@ The order checks prerequisites before choosing how to open the app. Try an objec
 ## Chapter Checkpoint
 
 You are ready to continue when you can start an AVD, verify it with ADB, open a compatible app in Expo Go, and explain why a custom development build needs native toolchain setup.
+
+## References
+
+- [Android Studio emulator setup](https://docs.expo.dev/get-started/set-up-your-environment/?platform=android)

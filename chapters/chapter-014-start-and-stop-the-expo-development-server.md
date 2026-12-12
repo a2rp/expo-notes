@@ -184,3 +184,7 @@ The `switch` handles every value in the `Target` union. Try adding a new target 
 ## Chapter Checkpoint
 
 You are ready to continue when you can start from the project root, connect a target, read a bundler error, clear the cache for a plausible cache problem, and stop the server deliberately.
+
+## References
+
+- [Start the development server](https://docs.expo.dev/get-started/start-developing/)

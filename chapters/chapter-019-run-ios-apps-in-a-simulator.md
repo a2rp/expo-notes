@@ -186,3 +186,7 @@ The helper suggests a path but does not confirm that a library is compatible or 
 ## Chapter Checkpoint
 
 You are ready to continue when you can open an app in an iOS Simulator on macOS, explain the simulator/device build difference, and plan a valid iOS test path from Windows or Linux.
+
+## References
+
+- [iOS Simulator setup](https://docs.expo.dev/get-started/set-up-your-environment/?platform=ios)

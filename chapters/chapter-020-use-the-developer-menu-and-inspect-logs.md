@@ -166,3 +166,7 @@ Even a masked preview may be unnecessary; the safest log is one that avoids cred
 ## Chapter Checkpoint
 
 You are ready to continue when you can open the development tools, trace an error to source, show a user-friendly error state, and keep private values out of logs.
+
+## References
+
+- [Debugging in Expo](https://docs.expo.dev/debugging/runtime-issues/)

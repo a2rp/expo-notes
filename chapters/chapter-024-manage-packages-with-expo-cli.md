@@ -205,3 +205,7 @@ If camera support requires a custom development build in this project, build and
 - Use `npm ci` for clean, lockfile-based installs.
 - Native dependencies may require a development build.
 - Review package changes and test on the platform where the feature will run.
+
+## References
+
+- [Expo CLI](https://docs.expo.dev/more/expo-cli/)

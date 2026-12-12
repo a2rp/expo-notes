@@ -232,3 +232,7 @@ The platform value comes from React Native. `formatScore` is ordinary TypeScript
 ## Chapter Checkpoint
 
 You are ready to continue when you can describe the role of Expo, React, and React Native; explain why a universal app still needs platform testing; and decide whether a behavior belongs in shared code, a platform check, or a platform-specific file.
+
+## References
+
+- [Expo introduction](https://docs.expo.dev/get-started/introduction/)

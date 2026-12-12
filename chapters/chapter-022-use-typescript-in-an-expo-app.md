@@ -259,3 +259,7 @@ The status check narrows the union. Only the success state contains `places`; th
 ## Chapter Checkpoint
 
 You are ready to continue when you can type props, model screen states as a union, validate unknown values, and explain why TypeScript annotations do not validate a server response at runtime.
+
+## References
+
+- [Expo TypeScript guide](https://docs.expo.dev/guides/typescript/)

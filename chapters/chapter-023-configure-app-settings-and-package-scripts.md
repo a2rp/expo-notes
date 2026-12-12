@@ -256,3 +256,7 @@ Run the app with `npm run start`, or run its web version with `npm run web`. In 
 - Keep each kind of setting in its proper file and preserve existing project configuration.
 - Check JSON syntax, inspect the resolved config, and rebuild when a change affects native code.
 - Never treat client-side configuration as a safe place for private secrets.
+
+## References
+
+- [Expo app configuration](https://docs.expo.dev/workflow/configuration/)

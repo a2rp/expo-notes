@@ -228,3 +228,7 @@ The solution uses a prop type, a reusable card, three text rows, and a parent sc
 ## Chapter Checkpoint
 
 You are ready to continue when you can explain what a component is, use `View` and `Text`, pass a prop, attach an `onPress` handler, and run a project while checking the visible result.
+
+## References
+
+- [Expo documentation](https://docs.expo.dev/)

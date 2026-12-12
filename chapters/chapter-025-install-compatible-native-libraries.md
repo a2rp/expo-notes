@@ -230,3 +230,7 @@ Before using this code, install a version of the camera library compatible with 
 - Config plugins apply supported native configuration during prebuild.
 - Declare permissions thoughtfully, request them at runtime, and handle denial.
 - Verify support and behavior on every platform your app targets.
+
+## References
+
+- [Using third-party libraries](https://docs.expo.dev/workflow/using-libraries/)

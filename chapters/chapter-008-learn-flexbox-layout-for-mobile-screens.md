@@ -255,3 +255,7 @@ The `columns` value changes when the window becomes wide enough. Each tile wrapp
 ## Chapter Checkpoint
 
 You are ready to continue when you can identify the two Flexbox axes, center elements, share space with `flex`, and adapt a layout using current window dimensions.
+
+## References
+
+- [React Native Flexbox](https://reactnative.dev/docs/flexbox)

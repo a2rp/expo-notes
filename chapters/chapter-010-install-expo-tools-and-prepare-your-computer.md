@@ -187,3 +187,7 @@ The function returns one message per missing item. Try a fully ready setup and a
 ## Chapter Checkpoint
 
 You are ready to continue when the terminal can report Node and package-manager versions, you know how you will run the app, and you can explain the platform limits of your chosen device or simulator.
+
+## References
+
+- [Expo environment setup](https://docs.expo.dev/get-started/set-up-your-environment/)

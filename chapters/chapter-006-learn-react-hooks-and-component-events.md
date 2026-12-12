@@ -261,3 +261,7 @@ When `running` becomes false, React runs cleanup and clears the interval. When i
 ## Chapter Checkpoint
 
 You are ready to continue when you can connect input events to state, follow the Rules of Hooks, add an effect with dependencies, and clean up work that should not continue after a screen is removed.
+
+## References
+
+- [React Hooks reference](https://react.dev/reference/react)

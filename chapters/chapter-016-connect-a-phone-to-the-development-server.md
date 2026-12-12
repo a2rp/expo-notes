@@ -159,3 +159,7 @@ Test the all-ready case and the case where the server is stopped and the QR code
 ## Chapter Checkpoint
 
 You are ready to continue when you can scan the current project's code, tell LAN and tunnel modes apart, and check network reachability without broadly weakening security.
+
+## References
+
+- [Expo Go on a device](https://docs.expo.dev/get-started/set-up-your-environment/?platform=android)

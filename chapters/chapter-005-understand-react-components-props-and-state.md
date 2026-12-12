@@ -269,3 +269,7 @@ The parent owns the book state; `BookRow` only displays one book. For a producti
 ## Chapter Checkpoint
 
 You are ready to continue when you can build a component, pass it typed props, store changing data with state, make immutable updates, and render a list with stable keys.
+
+## References
+
+- [React: passing props and state](https://react.dev/learn)

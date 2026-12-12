@@ -168,3 +168,7 @@ The recommendation is only a starting point. The developer still needs to verify
 ## Chapter Checkpoint
 
 You are ready to continue when you can explain why localhost, LAN, and tunnel behave differently and troubleshoot the route without disabling broad security protections.
+
+## References
+
+- [Expo CLI options](https://docs.expo.dev/more/expo-cli/)

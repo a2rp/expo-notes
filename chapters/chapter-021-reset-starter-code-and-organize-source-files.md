@@ -203,3 +203,7 @@ The relative import moves up two directories from `app/(tabs)` to the project ro
 ## Chapter Checkpoint
 
 You are ready to continue when you can inspect a starter, make a checkpoint, remove sample content without breaking navigation, and choose a simple folder layout for your own code.
+
+## References
+
+- [Expo tutorial: project files](https://docs.expo.dev/tutorial/create-your-first-app/)

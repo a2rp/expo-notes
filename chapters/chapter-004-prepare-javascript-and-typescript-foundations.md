@@ -275,3 +275,7 @@ Try changing the rule to give a fixed discount, then add a test for a basket jus
 ## Chapter Checkpoint
 
 You are ready to continue when you can read a typed function, create an object type, transform an array, use a safe default, and explain why asynchronous requests need loading and error handling.
+
+## References
+
+- [TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/intro.html)

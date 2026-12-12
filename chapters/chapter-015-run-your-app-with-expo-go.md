@@ -194,3 +194,7 @@ In a real app, connect `onRetry` to the networking or data-refresh behavior rath
 ## Chapter Checkpoint
 
 You are ready to continue when you can connect Expo Go to the active project, verify an edit on the phone, and identify when a custom development build is required.
+
+## References
+
+- [Expo Go](https://docs.expo.dev/get-started/expo-go/)

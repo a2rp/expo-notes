@@ -241,3 +241,7 @@ The root stack contains the tabs as a group, while the child tab layout selects 
 ## Chapter Checkpoint
 
 You are ready to continue when you can explain the difference between a layout and a route, choose a stack or tabs, and place a provider around the route tree.
+
+## References
+
+- [Expo Router root layout](https://docs.expo.dev/router/basics/core-concepts/)

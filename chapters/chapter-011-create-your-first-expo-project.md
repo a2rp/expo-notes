@@ -213,3 +213,7 @@ After trying the solution, add a Reset button that sets the count back to zero. 
 ## Chapter Checkpoint
 
 You are ready to continue when you can locate the project's home screen, start the server from the correct folder, make a visible edit, and explain the difference between a development session and a production app install.
+
+## References
+
+- [Create an Expo app](https://docs.expo.dev/get-started/create-a-project/)

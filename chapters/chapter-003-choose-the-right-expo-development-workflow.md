@@ -180,3 +180,7 @@ The most specific option is checked first. Try adding a test for a feature that 
 ## Chapter Checkpoint
 
 You are ready to continue when you can choose Expo Go for compatible learning work, a development build for custom native dependencies, and native folders when direct native code is genuinely required.
+
+## References
+
+- [Expo development workflows](https://docs.expo.dev/workflow/overview/)
