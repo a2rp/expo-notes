@@ -216,3 +216,7 @@ This is suitable for a short FAQ. If the collection grows large, use a virtualiz
 - Use `contentContainerStyle` for padding and alignment of the complete content.
 - Avoid nested same-direction scrollers unless the interaction is intentional.
 - Leave enough bottom room for safe areas and fixed footers.
+
+## References
+
+- [React Native ScrollView](https://reactnative.dev/docs/scrollview)

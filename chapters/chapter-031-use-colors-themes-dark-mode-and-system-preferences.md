@@ -224,3 +224,7 @@ If you later add a user-controlled theme choice, pass the effective palette into
 - Store an app-specific appearance choice separately if users can override the system.
 - Check readability and all interface states in both light and dark themes.
 - Never rely on color alone to communicate important information.
+
+## References
+
+- [React Native Appearance](https://reactnative.dev/docs/appearance)

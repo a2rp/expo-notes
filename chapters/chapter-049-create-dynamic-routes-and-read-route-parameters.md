@@ -230,3 +230,7 @@ In a real app, fetch the user through a data layer and show loading and request-
 - Use local params for the current route and global params only when necessary.
 - Treat every route parameter as input that needs validation and data lookup.
 - Keep sensitive information out of URLs and provide missing-data states.
+
+## References
+
+- [Expo Router dynamic routes](https://docs.expo.dev/router/reference/url-parameters/)

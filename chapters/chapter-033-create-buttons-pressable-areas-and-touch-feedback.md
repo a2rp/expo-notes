@@ -227,3 +227,7 @@ Import `useState` from React where the parent is declared. The child reports the
 - Expose disabled, selected, and busy states semantically as well as visually.
 - Keep app actions in a parent or feature layer and reusable button appearance in the component.
 - Prevent duplicate actions and test with assistive technologies.
+
+## References
+
+- [React Native Pressable](https://reactnative.dev/docs/pressable)

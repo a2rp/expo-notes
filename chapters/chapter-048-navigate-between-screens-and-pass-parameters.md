@@ -247,3 +247,7 @@ In a real application, keep the products in a shared data module or load them fr
 - Pass small route identifiers and fetch the current record in the destination.
 - Validate route and query parameters; direct entry is normal.
 - Keep secrets and large data out of URLs.
+
+## References
+
+- [Expo Router navigation](https://docs.expo.dev/router/basics/navigation/)

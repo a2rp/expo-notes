@@ -206,3 +206,7 @@ The route files should exist as `app/index.tsx`, `app/settings.tsx`, and `app/pr
 - Match `Stack.Screen` names to route paths without extensions.
 - Use `navigate`, `push`, and `replace` according to the intended history.
 - Directly opened routes need sensible behavior even without a parent screen.
+
+## References
+
+- [Expo Router layouts](https://docs.expo.dev/router/basics/layout/)

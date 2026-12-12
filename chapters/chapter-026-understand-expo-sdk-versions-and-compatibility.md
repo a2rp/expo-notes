@@ -194,3 +194,7 @@ After startup, test every affected route and native feature on the platforms the
 - Use compatibility checks and project diagnostics before and after upgrades.
 - Keep lockfiles committed so installs stay reproducible.
 - Upgrade deliberately, review changes, and test on the platforms you support.
+
+## References
+
+- [Expo SDK reference](https://docs.expo.dev/versions/latest/)

@@ -194,3 +194,7 @@ The tabs are peer destinations. The dynamic `bookId` route represents a particul
 - Use stacks for drill-down flows and tabs for a small set of peer destinations.
 - Keep reusable components outside the route directory.
 - Design routes to handle direct entry, missing data, and sensible back behavior.
+
+## References
+
+- [Expo Router introduction](https://docs.expo.dev/router/introduction/)

@@ -257,3 +257,7 @@ The parent can render several cards with different props. In a real app, the cal
 - Keep route screens, reusable components, and feature-specific code organized clearly.
 - Extract repeated or meaningful UI, but avoid unnecessary tiny components.
 - Keep data ownership in the parent or appropriate state layer.
+
+## References
+
+- [React Native components and APIs](https://reactnative.dev/docs/components-and-apis)

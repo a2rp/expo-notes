@@ -279,3 +279,7 @@ The button is only a form shell: replace the `console.log` with a submission fun
 - Provide persistent labels and handle keyboard overlap on real devices.
 - Keep input as text while the user edits, then validate and convert deliberately.
 - Avoid logging private field values and test platform-specific keyboard behavior.
+
+## References
+
+- [React Native TextInput](https://reactnative.dev/docs/textinput)

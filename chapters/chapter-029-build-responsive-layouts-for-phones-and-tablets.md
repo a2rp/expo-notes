@@ -218,3 +218,7 @@ For a production grid with many recipes, a `FlatList` with `numColumns` is more 
 - Use `useWindowDimensions` for layouts that respond to changing window size.
 - Test narrow, wide, landscape, tablet, and accessibility text scenarios.
 - Choose the right scroll container for the amount of content.
+
+## References
+
+- [React Native Flexbox](https://reactnative.dev/docs/flexbox)

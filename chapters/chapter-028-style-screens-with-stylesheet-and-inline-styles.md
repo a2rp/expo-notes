@@ -246,3 +246,7 @@ Usage:
 - Combine styles in an array; later entries override earlier ones.
 - Flexbox is the main layout tool, and a `View` defaults to column direction.
 - Test style states on different screen sizes and keep text readable.
+
+## References
+
+- [React Native StyleSheet](https://reactnative.dev/docs/stylesheet)

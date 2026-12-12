@@ -207,3 +207,7 @@ This handles a missing URI. A production component can also track the image's lo
 - Pick a resize mode that matches the content.
 - Load custom fonts before using their family names and handle load errors.
 - Add useful accessibility labels and choose bundled or remote assets intentionally.
+
+## References
+
+- [Expo Image](https://docs.expo.dev/versions/latest/sdk/image/)

@@ -189,3 +189,7 @@ Each route file must export its own screen component. The root layout should ren
 - Match `Tabs.Screen` names to route filenames without extensions.
 - Use clear labels and accessible names for every tab.
 - Put detail and editing flows in a stack above the tab destinations when appropriate.
+
+## References
+
+- [Expo Router tabs](https://docs.expo.dev/router/advanced/tabs/)

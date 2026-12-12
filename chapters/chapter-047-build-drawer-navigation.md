@@ -163,3 +163,7 @@ Create a default-exported screen component in each route file. The root layout s
 - Keep an explicit menu button, even when swipe-to-open is supported.
 - Keep navigation destinations separate from contextual or destructive actions.
 - Check the installed Expo Router version, required packages, and platform behavior.
+
+## References
+
+- [Expo Router drawer](https://docs.expo.dev/router/advanced/drawer/)

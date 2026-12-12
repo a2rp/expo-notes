@@ -221,3 +221,7 @@ The completion callback returns the scale to `1` after the spring finishes. If y
 - Prefer subtle, purposeful motion and test performance on target devices.
 - Respect reduced-motion preferences and keep state changes understandable without animation.
 - Follow the Reanimated version installed for the Expo SDK and rebuild native apps when setup changes require it.
+
+## References
+
+- [Reanimated getting started](https://docs.swmansion.com/react-native-reanimated/docs/fundamentals/getting-started/)

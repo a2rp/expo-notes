@@ -207,3 +207,7 @@ If the app does not already provide safe-area context, add `SafeAreaProvider` on
 - Add a provider only when the app setup needs one, and avoid duplicate providers.
 - Keep foreground controls safe while allowing decorative backgrounds to extend edge-to-edge.
 - Coordinate safe-area handling with navigation and system-bar styling.
+
+## References
+
+- [Expo StatusBar](https://docs.expo.dev/versions/latest/sdk/status-bar/)

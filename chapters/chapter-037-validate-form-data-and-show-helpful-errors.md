@@ -198,3 +198,7 @@ In a real form, show these errors at an appropriate time and validate again on t
 - Choose a validation timing that helps without disrupting typing.
 - Treat client-side checks as a usability aid, not a security boundary.
 - Handle server errors, protect private values, and test accessibility announcements.
+
+## References
+
+- [React Native TextInput](https://reactnative.dev/docs/textinput)

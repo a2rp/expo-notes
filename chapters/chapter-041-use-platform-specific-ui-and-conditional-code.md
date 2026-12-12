@@ -206,3 +206,7 @@ The callback should implement a platform-appropriate share flow, with a fallback
 - Keep large implementation differences in platform-specific files with matching props.
 - Isolate native-only imports so unsupported targets can still bundle.
 - Test the flows, layouts, and accessibility on each target platform.
+
+## References
+
+- [Platform-specific code](https://reactnative.dev/docs/platform-specific-code)

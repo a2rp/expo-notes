@@ -239,3 +239,7 @@ Add fields and save behavior before using this as a real form. If users can open
 - Use nested layouts for a real subflow with shared navigation behavior.
 - Test direct entry, dismissal, unsaved data, and platform differences.
 - Keep short confirmations simple and modal content focused.
+
+## References
+
+- [Expo Router modal routes](https://docs.expo.dev/router/advanced/modals/)

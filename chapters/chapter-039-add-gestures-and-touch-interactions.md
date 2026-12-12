@@ -196,3 +196,7 @@ The visible “More” button offers the same action as the long press. In a ful
 - Coordinate competing gestures with scrolling and test real device behavior.
 - Add the gesture root once when the project requires it.
 - Use the API version installed in the project and provide accessible feedback.
+
+## References
+
+- [React Native Gesture Handler](https://docs.swmansion.com/react-native-gesture-handler/docs/)

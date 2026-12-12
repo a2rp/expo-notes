@@ -243,3 +243,7 @@ Example parent:
 - Handle Android back behavior and keep a safe way to dismiss.
 - Protect unsaved input from accidental dismissal.
 - Choose a bottom sheet only when contextual, partial-screen presentation helps.
+
+## References
+
+- [React Native Modal](https://reactnative.dev/docs/modal)

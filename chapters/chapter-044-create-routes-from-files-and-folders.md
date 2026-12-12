@@ -249,3 +249,7 @@ This example displays the route ID. A real page should look up the article and s
 - Parenthesis groups organize routes without adding URL segments.
 - Square brackets define dynamic route parameters.
 - Keep utilities and reusable components outside the route tree and validate route input.
+
+## References
+
+- [Expo Router notation](https://docs.expo.dev/router/basics/notation/)

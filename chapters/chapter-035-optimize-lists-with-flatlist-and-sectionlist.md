@@ -226,3 +226,7 @@ The list state belongs to the parent. Updating with `map` creates a new array an
 - Use list headers and empty states instead of nesting another scroll view.
 - Update list data immutably and distinguish loading from empty.
 - Measure performance before adding complex optimizations.
+
+## References
+
+- [React Native FlatList](https://reactnative.dev/docs/flatlist)

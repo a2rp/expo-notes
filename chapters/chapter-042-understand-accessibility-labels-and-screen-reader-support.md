@@ -216,3 +216,7 @@ The control's visible task title and checked state give it a meaningful accessib
 - Keep touch targets, text scaling, contrast, and focus order usable.
 - Announce meaningful updates without overwhelming assistive technology.
 - Test key flows with screen readers and other input methods on target platforms.
+
+## References
+
+- [React Native accessibility](https://reactnative.dev/docs/accessibility)
