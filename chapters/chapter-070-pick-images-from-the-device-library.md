@@ -140,3 +140,7 @@ The screen should provide a fallback avatar and handle picker exceptions. If the
 - A local URI may be temporary; copy it if long-term access is required.
 - Request only the permissions needed by the chosen feature.
 - Validate uploads on both client and server.
+
+## References
+
+- [Expo ImagePicker](https://docs.expo.dev/versions/latest/sdk/imagepicker/)

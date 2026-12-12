@@ -145,3 +145,7 @@ For example, `nextState('recording', 'stop')` returns `'saving'`. UI buttons sho
 - Use the API version compatible with the installed Expo SDK.
 - Handle interruptions and release playback/recording resources.
 - Explain where audio is saved and ask before uploading or sharing it.
+
+## References
+
+- [Expo Audio](https://docs.expo.dev/versions/latest/sdk/audio/)

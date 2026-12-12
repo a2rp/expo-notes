@@ -182,3 +182,7 @@ The allowlist permits only simple `/orders` paths and ID-like segments; it rejec
 - Validate return paths and prefer an internal route allowlist.
 - Use `replace` after completed login when the login screen should leave history.
 - Prevent loops and keep authorization checks on the server.
+
+## References
+
+- [Expo Router authentication](https://docs.expo.dev/router/advanced/authentication/)

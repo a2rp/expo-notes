@@ -178,3 +178,7 @@ This minimal example displays a query received in the URL. A real search form sh
 - Test direct URL entry, browser history, reload, and deployed hosting behavior.
 - Use query params for safe shareable state and keep secrets out of URLs.
 - Provide browser alternatives for native-only features and preserve web accessibility.
+
+## References
+
+- [Expo web](https://docs.expo.dev/workflow/web/)

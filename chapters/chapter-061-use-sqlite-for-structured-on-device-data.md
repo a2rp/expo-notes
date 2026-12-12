@@ -216,3 +216,7 @@ SQLite stores this boolean-like field as an integer (`0` or `1`). Convert it to 
 - Define ordering explicitly and add indexes only for useful query patterns.
 - Use transactions for related writes and versioned migrations for schema changes.
 - Handle loading and errors, and refresh the interface after writes.
+
+## References
+
+- [Expo SQLite](https://docs.expo.dev/versions/latest/sdk/sqlite/)

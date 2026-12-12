@@ -112,3 +112,7 @@ The UI calls the matching player method and updates from the player's status eve
 - Reflect real player status and provide loading, error, and retry states.
 - Pause and release resources according to screen lifecycle.
 - Consider bandwidth, captions, accessibility, and unexpected autoplay.
+
+## References
+
+- [Expo Video](https://docs.expo.dev/versions/latest/sdk/video/)

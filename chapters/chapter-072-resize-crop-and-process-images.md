@@ -136,3 +136,7 @@ The caller should catch errors, keep the original URI, and decide when to delete
 - Processing creates a new file; manage its lifetime separately from the original.
 - Keep memory use reasonable and provide a retry path on failure.
 - Client-side image manipulation improves experience but does not replace server validation.
+
+## References
+
+- [Expo ImageManipulator](https://docs.expo.dev/versions/latest/sdk/imagemanipulator/)

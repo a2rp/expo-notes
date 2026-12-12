@@ -146,3 +146,7 @@ In a complete screen, catch capture errors and display a friendly message. Rende
 - Handle capture progress, errors, preview, and retake.
 - A temporary photo URI is not automatically permanent storage.
 - Clearly explain how captured media will be saved, uploaded, or used.
+
+## References
+
+- [Expo Camera](https://docs.expo.dev/versions/latest/sdk/camera/)

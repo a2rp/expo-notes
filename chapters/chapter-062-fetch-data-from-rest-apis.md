@@ -177,3 +177,7 @@ The sample address is illustrative and should be replaced by the actual service 
 - Check status explicitly; HTTP error statuses do not automatically reject the promise.
 - Show loading, success, empty, and failure states in the interface.
 - Validate runtime data and never expose private credentials in URLs or app code.
+
+## References
+
+- [Using Fetch](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)

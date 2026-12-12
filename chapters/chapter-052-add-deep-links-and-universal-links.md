@@ -176,3 +176,7 @@ Before showing content, validate the identifier, load the article, handle missin
 - Expo Router maps supported URL paths to route files, but the OS domain association still needs setup.
 - Treat every link as untrusted input and enforce access on the server.
 - Test cold starts, warm starts, installed-app behavior, and web fallback using development or release builds.
+
+## References
+
+- [Expo linking into your app](https://docs.expo.dev/linking/into-your-app/)

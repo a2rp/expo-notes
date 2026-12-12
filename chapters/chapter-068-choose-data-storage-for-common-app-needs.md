@@ -116,3 +116,7 @@ If recipes must synchronize across devices, add a server API as the shared sourc
 - Use key-value storage for small non-secret preferences and secure storage for secrets.
 - Use databases for structured searchable collections and file storage for large media.
 - Local persistence is not a substitute for server synchronization or authorization.
+
+## References
+
+- [Expo data storage](https://docs.expo.dev/develop/user-interface/store-data/)

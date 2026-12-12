@@ -142,3 +142,7 @@ The user-triggered action avoids moving the map unexpectedly while someone is ex
 - Select accuracy based on the feature, not by defaulting to maximum precision.
 - Handle denied, unavailable, and approximate locations gracefully.
 - Stop location updates when they are no longer needed and protect location data.
+
+## References
+
+- [Expo Location](https://docs.expo.dev/versions/latest/sdk/location/)

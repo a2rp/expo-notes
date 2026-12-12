@@ -180,3 +180,7 @@ The function accepts a request callback so the caller can pass a GET request. In
 - Be careful retrying writes that may have completed on the server.
 - Cancel obsolete requests and preserve useful cached content offline.
 - Treat connectivity status as a hint and handle every request outcome.
+
+## References
+
+- [TanStack Query guide](https://tanstack.com/query/latest/docs/framework/react/overview)

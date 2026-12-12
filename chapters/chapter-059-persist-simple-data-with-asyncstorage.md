@@ -218,3 +218,7 @@ The loader handles missing, malformed, and wrong-shaped data. The caller should 
 - JSON lets you persist small objects and arrays; parsing and shape validation are both important.
 - Use clear defaults, loading states, and error handling.
 - Keep ordinary preferences here; use secure storage for secrets and a database for structured collections.
+
+## References
+
+- [AsyncStorage](https://react-native-async-storage.github.io/async-storage/docs/usage/)

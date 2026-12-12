@@ -171,3 +171,7 @@ This is basic client-side validation for feedback. The backend must perform its 
 - Prevent duplicate submits and handle server errors gracefully.
 - Keep multi-screen drafts in a shared owner and persist only when needed.
 - Plan for keyboard behavior, labels, focus, and accessibility from the start.
+
+## References
+
+- [React Native TextInput](https://reactnative.dev/docs/textinput)

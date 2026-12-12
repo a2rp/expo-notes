@@ -270,3 +270,7 @@ Build and install the app again, verify both association files, then test articl
 - iOS's team/bundle ID and `applinks:` domain must match the AASA file.
 - Association files must be valid, public JSON served over HTTPS at their exact well-known paths.
 - Rebuild native apps after changing linking configuration and test actual installed builds.
+
+## References
+
+- [Expo linking configuration](https://docs.expo.dev/linking/overview/)

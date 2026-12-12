@@ -168,3 +168,7 @@ The placeholder endpoint and native file-object adaptation must match the actual
 - Multipart field names and accepted formats come from the server contract.
 - Let the runtime set the multipart boundary and handle cancellation normally.
 - Validate on both client and server, and account for large files and uncertain retries.
+
+## References
+
+- [Expo FileSystem](https://docs.expo.dev/versions/latest/sdk/filesystem/)

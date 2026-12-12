@@ -218,3 +218,7 @@ The provider should restore and clear the session safely. Private API requests m
 - Enforce authentication and authorization on every protected server request.
 - Handle login, logout, expired sessions, and direct links as complete flows.
 - Keep credentials private and give authentication failures safe, actionable messages.
+
+## References
+
+- [Expo Router authentication](https://docs.expo.dev/router/advanced/authentication/)

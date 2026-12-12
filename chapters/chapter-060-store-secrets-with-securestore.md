@@ -176,3 +176,7 @@ The boolean result lets the caller avoid claiming that persistence succeeded. A 
 - Handle asynchronous failures and a missing token without crashing.
 - Never print or expose secret values in errors, URLs, source code, or logs.
 - Local secure storage is one part of authentication, not a replacement for server-side security.
+
+## References
+
+- [Expo SecureStore](https://docs.expo.dev/versions/latest/sdk/securestore/)

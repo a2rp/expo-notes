@@ -160,3 +160,7 @@ Rejecting a timestamp in the future avoids calling a clock-skewed cache “fresh
 - Keep offline edits in a durable queue until they are confirmed or discarded.
 - Use server-backed idempotency and conflict rules for reliable synchronization.
 - Separate data access from screen components to keep behavior consistent.
+
+## References
+
+- [TanStack Query caching](https://tanstack.com/query/latest/docs/framework/react/guides/caching)

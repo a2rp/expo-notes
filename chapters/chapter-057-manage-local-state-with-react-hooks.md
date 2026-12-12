@@ -206,3 +206,7 @@ The item array is the source state. `totalUnits` and `totalPrice` are derived ea
 - Use updater functions when new state depends on old state.
 - Create new arrays and objects instead of mutating existing state.
 - Derive values from source state and move state upward only when components need to share it.
+
+## References
+
+- [React state: useState](https://react.dev/reference/react/useState)

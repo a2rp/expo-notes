@@ -123,3 +123,7 @@ The helper decides the next step but does not perform the platform request. The 
 - Offer alternatives and request the minimum access necessary.
 - Re-check permission when resuming a protected feature.
 - Permission is not a replacement for clear privacy practices.
+
+## References
+
+- [Expo permissions](https://docs.expo.dev/guides/permissions/)

@@ -128,3 +128,7 @@ The sample URL is a placeholder. This helper checks basic shape; real deployment
 - `EXPO_PUBLIC_` variables are public and must never contain server secrets.
 - Parse strings deliberately and validate required values.
 - Keep one config module and verify the selected environment before release builds.
+
+## References
+
+- [Expo environment variables](https://docs.expo.dev/guides/environment-variables/)

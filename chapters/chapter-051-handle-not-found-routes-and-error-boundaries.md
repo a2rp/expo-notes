@@ -211,3 +211,7 @@ In a production app, log diagnostic details safely and handle expected profile l
 - Export route-level `ErrorBoundary` components for unexpected rendering failures.
 - Give users safe messages and a useful retry or navigation action.
 - Keep raw errors and sensitive values out of the interface and logs.
+
+## References
+
+- [Expo Router error handling](https://docs.expo.dev/router/error-handling/)

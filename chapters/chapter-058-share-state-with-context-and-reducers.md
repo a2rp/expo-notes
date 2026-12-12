@@ -217,3 +217,7 @@ The reducer handles state transitions only. In a real app, create a reliable uni
 - Keep reducers pure and return new immutable state.
 - Context plus a reducer can share feature state and actions across a route group.
 - Keep simple local state local and server data in an appropriate data layer.
+
+## References
+
+- [React useContext](https://react.dev/reference/react/useContext)
